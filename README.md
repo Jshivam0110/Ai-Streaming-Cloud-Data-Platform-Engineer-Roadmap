@@ -1,9 +1,7 @@
 # Ai-Streaming-Cloud-Data-Platform-Engineer-Roadmap
 A hands-on self-learning roadmap for becoming an AI-focused Cloud Data Platform Engineer — covering Python, SQL, RDBMS, AWS, Oracle GoldenGate CDC, Kafka, PySpark, Databricks, Snowflake, Airflow, data modeling, streaming, data governance, Gemini API, Hugging Face, LangChain, RAG, and MLOps.
 
-############################################################################################################################################################################################################################
-
-Copy the block below into your repository’s root `README.md`:
+#############################################################################
 
 ````markdown
 # Weekly Routine
@@ -53,7 +51,7 @@ WEEKLY TIME BREAKDOWN
 ```
 ````
 
-############################################################################################################################################################################################################################
+#############################################################################
 
 # 🚀 Real-Time Data & AI Engineering Roadmap
 
