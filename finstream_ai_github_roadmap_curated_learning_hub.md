@@ -65,7 +65,7 @@ Designed specifically to bridge **4+ years of Oracle GoldenGate (CDC) domain exp
   Apache Airflow DAGs  +  GitHub Actions CI/CD  +  Pytest & dbt Data Quality Gates
 
 ```
-
+```text
 ## 📚 Master Curated Learning Directory (Best-in-Class Verified Links)
 
 > **Why these specific instructors?** Every resource below has been hand-picked for **crystal-clear, plain English explanation**, **visual whiteboard/iPad architecture diagrams before coding**, and **100% hands-on project execution**.
