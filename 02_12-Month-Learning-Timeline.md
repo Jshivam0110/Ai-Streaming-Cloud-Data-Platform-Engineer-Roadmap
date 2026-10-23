@@ -1,9 +1,6 @@
-Copy the block below into your repository’s root `README.md`:
-
-````markdown
 # 12-Month (4-Quarter) Master Execution Timeline
 
-```text
+
 ==========================================================================================
 QUARTER 1: LAYER 0 — THE ZERO-TO-ONE ENGINEERING FOUNDATION
 Months 1 to 3 (Weeks 1–12)
@@ -317,5 +314,3 @@ WEEKS 50–52:
       * Remote
   - Clear SQL / Python / System Design interview rounds.
   - Negotiate multiple offers.
-```
-````
