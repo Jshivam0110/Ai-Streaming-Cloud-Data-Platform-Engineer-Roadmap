@@ -18,7 +18,7 @@ Designed specifically to bridge **4+ years of Oracle GoldenGate (CDC) domain exp
 
 ## 🏗️ End-to-End Chronological System Architecture (`Layer 0` $\rightarrow$ `Layer 10`)
 
-```
+
 [ LAYER 0: CORE ENGINEERING PREREQUISITES (Weeks 1–12) ]
   Linux & Bash (0A) ──► Networking & APIs (0B) ──► Analytical SQL (0C) ──► Python (0D) ──► AWS Core (0E) ──► Git & Docker (0F)
                                                         │
