@@ -1,6 +1,3 @@
-Copy the block below into your repository’s root `README.md`:
-
-````markdown
 # 📚 Master Curated Learning Directory
 
 **Best-in-Class Verified Links**
@@ -73,4 +70,4 @@ Every resource below has been hand-picked for:
 |---|---|---|---|---|---|
 | **10A** | Workflow Orchestration — Apache Airflow | Ansh Lamba & Darshil Parmar | [Airflow Tutorial for Beginners — Full 6-Hour Course](https://www.youtube.com/watch?v=IiczxlbQb8s) <br> [Learn Apache Airflow in 10 Minutes — Quick Overview](https://www.youtube.com/watch?v=5peQThvQmQk) | [Apache Airflow Docker Compose Quickstart](https://airflow.apache.org/docs/apache-airflow/stable/howto/docker-compose/index.html) | Step-by-step hands-on guide to running Airflow in Docker, writing Python DAGs, scheduling Lakehouse/AI jobs, and handling retries. |
 | **10B** | End-to-End Integration & CI/CD Automation | Ansh Lamba | [Walmart Data Engineering End-to-End Project — Airflow + dbt + Databricks](https://www.youtube.com/watch?v=ZEE-jNAthB0) | [GitHub Actions Documentation](https://docs.github.com/en/actions) | Connects the complete Layer 0–10 pipeline into a production-style workflow and demonstrates automated testing and deployment using GitHub Actions. |
-````
+
