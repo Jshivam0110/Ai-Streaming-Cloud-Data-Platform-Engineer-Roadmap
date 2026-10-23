@@ -1,6 +1,6 @@
 Copy the block below into your repository’s root `README.md`:
 
-````markdown
+
 # 🚀 FinStream-AI: Real-Time CDC, Lakehouse & GenAI RAG Platform
 
 ## 12-Month Career Transition Roadmap & Master Learning Hub  
@@ -17,17 +17,9 @@ It is designed specifically to bridge **4+ years of Oracle GoldenGate (CDC) doma
 - **Streaming Lakehouse:** Kafka + PySpark + Delta Lake + Databricks/Snowflake + dbt  
 - **Enterprise GenAI:** Vector Embeddings + Oracle 26ai Vector Search + Real-Time LangChain RAG  
 
-This roadmap progresses chronologically from:
-
-```text
-Layer 0: Core Engineering Prerequisites
-        │
-        ▼
-Layer 10: DataOps & CI/CD
-```
 
 ---
-
+````markdown
 ## 🎯 Target Roles Unlocked Across Milestones
 
 | Milestone | Completion Point | Layers Covered | Target Role | Salary Range |
@@ -36,7 +28,7 @@ Layer 10: DataOps & CI/CD
 | **Milestone 2** | End of Month 9 | Layers 0 to 6 | Senior Streaming & Lakehouse Data Engineer | ₹24 – ₹38 LPA |
 | **Milestone 3** | End of Month 12 | Layers 0 to 10 | AI Data Engineer / Real-Time RAG Platform Engineer | ₹30 – ₹50+ LPA |
 
----
+
 
 ## 🧭 Platform Capability
 
