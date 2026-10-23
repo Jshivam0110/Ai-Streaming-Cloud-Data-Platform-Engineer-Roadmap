@@ -10,7 +10,7 @@ To complete this plan in 52 weeks without sacrificing your current job performan
 ````markdown
 
 ==========================================================================================
-WEEKLY TIME BREAKDOWN
+WEEKLY TIME BREAKDOWN : 10 Hours/ Week
 ==========================================================================================
 
   Monday      [ 1 Hour ]  Concept Videos / Documentation / Practice Problems
@@ -19,9 +19,7 @@ WEEKLY TIME BREAKDOWN
   Thursday    [ 1 Hour ]  Concept Videos / Documentation / Practice Problems
   Friday      [ Rest   ]  Complete Recovery
   Saturday    [ 3 Hours ] Deep Hands-On Docker Compose Lab
-  Sunday      [ 2 Hours ] Revision + GitHub Documentation
+  Sunday      [ 3 Hours ] Revision + GitHub Documentation
 
-  TOTAL WEEKLY COMMITMENT: 9 HOURS
-
-edIn transformation, drill top 50 hybrid interview questions, and apply across all 3 role buckets.
+  TOTAL WEEKLY COMMITMENT: 10 HOURS
 
