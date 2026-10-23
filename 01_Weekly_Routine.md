@@ -1,13 +1,11 @@
 Copy the block below into your repository’s root `README.md`:
 
-````markdown
 # Weekly Routine
 
 ## Why This 1-Year Plan Never Causes Burnout
 
 To complete this plan in 52 weeks without sacrificing your current job performance, sleep, or family life, follow this **9-Hour Weekly Rhythm**.
 
-```text
 ==========================================================================================
 YOUR WEEKLY ROUTINE — 9 HOURS PER WEEK
 ==========================================================================================
@@ -45,5 +43,4 @@ WEEKLY TIME BREAKDOWN
   Sunday      [ 2 Hours ] Revision + GitHub Documentation
 
   TOTAL WEEKLY COMMITMENT: 9 HOURS
-```
-````
+
