@@ -1,6 +1,4 @@
-Copy the block below into your repository’s root `README.md`:
 
-````markdown
 # 52-Week Hands-On Lab & Capstone Execution Tracker
 
 Use the interactive checkboxes below to track your weekly progress directly on GitHub.
