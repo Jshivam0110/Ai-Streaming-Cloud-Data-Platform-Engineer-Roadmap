@@ -16,6 +16,8 @@ Designed specifically to bridge **4+ years of Oracle GoldenGate (CDC) domain exp
 
 3. **Milestone 3 (End of Month 12 — Layers 0 to 10):** AI Data Engineer / Real-Time RAG Platform Engineer (`₹30 – ₹50+ LPA`)
 
+```text
+
 ## 🏗️ End-to-End Chronological System Architecture (`Layer 0` $\rightarrow$ `Layer 10`)
 
 
