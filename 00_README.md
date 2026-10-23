@@ -7,7 +7,6 @@ A structured learning path from engineering fundamentals to production-grade rea
 
 Copy the block below directly into your repository’s root `README.md`:
 
-````markdown
 # Learning Flowchart
 
 ```text
@@ -126,8 +125,6 @@ PHASE IV: PRODUCTION ORCHESTRATION & AUTOMATION (Pick ONLY the Top 2 Industry St
   └─ 10B. Automated Deployment: Using GitHub Actions to automatically test and deploy your pipeline code.
      ├── Exact Tech to Learn : Apache Airflow + GitHub Actions (CI/CD)
      └── 100% Free Lab Tool  : `Apache Airflow` (Free Docker Compose) + `GitHub Actions` (Free Tier)
-```
-````
 
 ## 📊 Learning Flowchart
 
