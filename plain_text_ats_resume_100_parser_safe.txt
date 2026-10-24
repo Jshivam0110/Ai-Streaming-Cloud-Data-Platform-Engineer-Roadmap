@@ -1,0 +1,87 @@
+================================================================================
+[YOUR FULL NAME]
+Real-Time AI & Streaming Data Platform Engineer | Senior Data Engineer
+Location: [Pune / Bengaluru / Hyderabad / Remote, India]
+Phone: [+91-XXXXXXXXXX] | Email: [your.email@example.com]
+LinkedIn: [linkedin.com/in/your-profile] | GitHub: [github.com/your-username]
+================================================================================
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Production-focused Real-Time AI & Streaming Data Platform Engineer with 4+ years
+of hands-on experience in high-availability database replication, transaction-log
+Change Data Capture (Oracle GoldenGate 23ai/26ai Microservices, Debezium), and
+distributed streaming lakehouse architectures. Proven expertise in bridging
+mission-critical OLTP databases (Oracle 19c/26ai, PostgreSQL 16) into Apache
+Kafka (KRaft), PySpark Structured Streaming, AWS S3 / Delta Lake, Snowflake /
+Databricks, dbt Core, and real-time Vector Search & LangChain RAG microservices.
+
+CORE TECHNICAL SKILLS
+--------------------------------------------------------------------------------
+* Real-Time CDC & OLTP Databases: Oracle GoldenGate 19c/23ai/26ai Microservices
+  (REST APIs, Integrated Extract, Distribution Server, Kafka Handler), Debezium
+  (pgoutput), Oracle AI Database 26ai (ARCHIVELOG, Supplemental Logging, Commit
+  SCN), PostgreSQL 16 (Logical WAL, REPLICA IDENTITY FULL), Advanced SQL
+* Event Streaming & Stream Processing: Apache Kafka (KRaft Mode), Confluent
+  Schema Registry (Avro, JSON Schema, BACKWARD Evolution, Dead-Letter Queues),
+  Apache Spark 3.5, PySpark Structured Streaming (Event-Time Watermarking,
+  Stateful SCN Deduplication, Broadcast Joins, Catalyst Regex/SHA-256 PII Masking)
+* Cloud Lakehouse & Data Modeling: AWS (S3, IAM, VPC, EC2, Glue, Athena, Boto3),
+  Delta Lake (_delta_log, ACID MERGE INTO, Time Travel, Change Data Feed CDF,
+  OPTIMIZE, ZORDER, VACUUM), Snowflake, Databricks SQL, dbt Core (Medallion
+  Bronze/Silver/Gold, Incremental Merge, SCD Type 2 Snapshots, dbt test)
+* GenAI, Vector Databases & Real-Time RAG: Oracle 26ai AI Vector Search (VECTOR
+  Data Type, HNSW Cosine Index, VECTOR_DISTANCE), ChromaDB, Pinecone, Google
+  Gemini API (text-embedding-004), HuggingFace Sentence-Transformers, LangChain
+  (LCEL), FastAPI (REST Microservices), Streamlit, Pydantic
+* DataOps, Orchestration & Linux Security: Apache Airflow 2.10 (TaskFlow DAGs,
+  Sensors, XComs), GitHub Actions CI/CD (ruff, pytest, DagBag validation),
+  Docker & Docker Compose, Ubuntu Linux (WSL2, Bash Scripting, awk/sed/grep,
+  FHS /etc chmod 600 & /opt chmod 750, Cron Job Automation)
+
+PROFESSIONAL EXPERIENCE
+--------------------------------------------------------------------------------
+[CURRENT COMPANY NAME] | [City, India]
+Senior Streaming Data & GoldenGate CDC Engineer | [Month Year] - Present
+
+* Zero-Data-Loss Hybrid CDC Architecture: Engineered and operated sub-second
+  Change Data Capture pipelines replicating 50M+ daily financial transactions
+  from Oracle 19c/26ai (Integrated Extract) and PostgreSQL 16 (Debezium Logical
+  WAL) into Apache Kafka (KRaft) with 99.99% availability.
+* Zero-Touch GoldenGate REST Automation: Replaced manual GGSCI operations by
+  building Python provisioning and self-healing observability daemons against
+  Oracle GoldenGate 23ai/26ai Microservices REST APIs (/services/v2/) and Kafka
+  Connect (:8083), reducing mean time to recovery (MTTR) by 70%.
+* Stateful PySpark Streaming & DPDP PII Governance: Built PySpark Structured
+  Streaming pipelines with 10-minute Event-Time Watermarking, two-stage Oracle
+  Commit SCN deduplication, and native Catalyst regex/SHA-256 PII scrubbing
+  (enforcing [Aadhaar Redacted], PAN tokenization, and phone masking in memory).
+* ACID S3 Delta Lakehouse & dbt Core Modeling: Implemented atomic DeltaTable
+  MERGE INTO upserts and tombstone deletes on AWS S3 Delta Lake guarded by
+  monotonic SCN watermarks (source.scn > target.scn), and modeled Bronze,
+  Silver, and Gold Star Schemas and SCD Type 2 dimensions using dbt Core.
+* Linux Production Hardening & Cron Automation: Standardized runtime scripts
+  under /opt (chmod 750), secured API/DB credentials in /etc/pipeline (chmod
+  600), and automated Kafka compaction, Delta OPTIMIZE/VACUUM, and health
+  audits via weekday cron jobs (*/30 * * * 1-5) and Apache Airflow DAGs.
+
+FLAGSHIP PRODUCTION ARCHITECTURE PROJECT
+--------------------------------------------------------------------------------
+FinStream-AI: 10-Layer Real-Time CDC, Medallion Lakehouse & Vector RAG Platform
+Repository: [github.com/your-username/finstream-ai-data-platform]
+
+* Incremental AI Vector Pipeline (80%+ Cost Reduction): Built an MD5 content-
+  hash-gated Python embedding pipeline (Google Gemini API & local HuggingFace
+  all-MiniLM-L6-v2) with Parent-Header Recursive Chunking and Pre-Embedding PII
+  Guardrails that vectorizes only newly modified Gold Customer 360 records.
+* CDC-Synchronized Hybrid Vector Search & LangChain Copilot: Synchronized live
+  SCN-guarded vector upserts and Right-to-be-Forgotten deletes into Oracle 26ai
+  AI Vector Search (HNSW Cosine) and ChromaDB, serving an async LangChain LCEL
+  + FastAPI + Streamlit Banking Copilot with <3s CDC-to-AI freshness, mandatory
+  [Chunk_ID | SCN=...] citations, and a 4-gate GitHub Actions CI/CD workflow.
+
+EDUCATION & CERTIFICATIONS
+--------------------------------------------------------------------------------
+* B.E. / B.Tech in [Computer Science / IT / E&TC] | [University Name] ([Year])
+* Certifications: Oracle GoldenGate Microservices & 23ai/26ai AI Vector Search |
+  AWS Cloud & Databricks Lakehouse Engineering
